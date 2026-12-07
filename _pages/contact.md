@@ -55,12 +55,12 @@ Daegu 42601, South Korea
 
 ### Kiri Choi
 
-Backeun Hall, Room 252  
+Backeun Hall, Room 351  
 Department of Biological Sciences, Keimyung University  
 1095 Dalgubeol-daero, Dalseo-gu  
 Daegu 42601, South Korea
 
-백은관 252호  
+백은관 351호  
 계명대학교 생명과학과  
 대구광역시 달서구 달구벌대로 1095 (우)42601  
 
