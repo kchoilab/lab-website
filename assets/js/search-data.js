@@ -52,7 +52,7 @@ ninja.data = [{
         },{id: "nav-news",
           title: "News",
           description: "",
-          content: "K                                                Kiri Choi                                9월 01일 (편집됨)                                      We have been awarded by NRF!                    2026년 9월 01일                    Our lab has been awarded the National Research Foundation of Korea (NRF) Core Research grant!                                                                              K                                                Kiri Choi                                8월 27일 (편집됨)                                      Start of Semester Party                    2026년 8월 27일                                                                                                    K                                                Kiri Choi                                6월 26일 (편집됨)                                      End of Semester Party                    2026년 6월 26일                                                                                                    K                                                Kiri Choi                                4월 10일 (편집됨)                                      Spring Lab outing                    2026년 4월 10일                                                                                      K                                                Kiri Choi                                3월 27일 (편집됨)                                      The IN/SBLab website is officially live!                    2026년 3월 27일                                                                                K                                                Kiri Choi                                3월 27일 (편집됨)                                      Open Positions                    2026년 3월 27일                    We are actively recruiting MS/PhD students with backgrounds in Biology, Physics, CS, Statistics, or Bioengineering.                          Department of Biological Sciences |    Keimyung University                      ▶        ⚙️ Site Map                    People        Research        Publications        Teaching        Software        News        Contact                  Join us        © 2026 Kiri Choi.All rights reserved.",
+          content: "K                                                Kiri Choi                                12월 04일 (편집됨)                                      Frontiers in Bio-Soft Matter Physics                    2026년 12월 04일                      Junwoo gave a fantastic poster presentation at Frontiers in Bio-Soft Matter Physics Workshop hosted by KIAS!                                                                              K                                                Kiri Choi                                9월 07일 (편집됨)                                      KSBNS K-brain 2026                    2026년 9월 07일                      Dongheon and Jinseok presented at the 29th Annual Meeting of KSBNS K-Brain 2026 hosted by the Korean Society for Brain and Neural Sciences! Great job!                                                            K                                                Kiri Choi                                9월 01일 (편집됨)                                      We have been awarded by NRF!                    2026년 9월 01일                    Our lab has been awarded the National Research Foundation of Korea (NRF) Core Research grant!                                                                              K                                                Kiri Choi                                8월 27일 (편집됨)                                      Start of Semester Party                    2026년 8월 27일                                                                                                    K                                                Kiri Choi                                6월 26일 (편집됨)                                      End of Semester Party                    2026년 6월 26일                                                                                                    K                                                Kiri Choi                                4월 10일 (편집됨)                                      Spring Lab outing                    2026년 4월 10일                                                                                      K                                                Kiri Choi                                3월 27일 (편집됨)                                      The IN/SBLab website is officially live!                    2026년 3월 27일                                                                                K                                                Kiri Choi                                3월 27일 (편집됨)                                      Open Positions                    2026년 3월 27일                    We are actively recruiting MS/PhD students with backgrounds in Biology, Physics, CS, Statistics, or Bioengineering.                          Department of Biological Sciences |    Keimyung University                      ▶        ⚙️ Site Map                    People        Research        Publications        Teaching        Software        News        Contact                  Join us        © 2026 Kiri Choi.All rights reserved.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/news/";
@@ -65,7 +65,31 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "post-we-have-been-awarded-by-nrf",
+        },{id: "post-frontiers-in-bio-soft-matter-physics",
+        
+          title: "Frontiers in Bio-Soft Matter Physics",
+        
+        description: "",
+        content: "Junwoo gave a fantastic poster presentation at Frontiers in Bio-Soft Matter Physics Workshop hosted by KIAS!",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/news/2026/FrontiersInBiosoftMatterPhysics/";
+          
+        },
+      },{id: "post-ksbns-k-brain-2026",
+        
+          title: "KSBNS K-brain 2026",
+        
+        description: "",
+        content: "Dongheon and Jinseok presented at the 29th Annual Meeting of KSBNS K-Brain 2026 hosted by the Korean Society for Brain and Neural Sciences! Great job!",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/news/2026/KBrain/";
+          
+        },
+      },{id: "post-we-have-been-awarded-by-nrf",
         
           title: "We have been awarded by NRF!",
         
